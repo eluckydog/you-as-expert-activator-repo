@@ -1,0 +1,24 @@
+# API Configuration
+api:
+  provider: openai
+  model: pool-hy3-preview
+  # QClaw local LLM proxy
+  openai_api_key: ${QCLAW_LLM_API_KEY}
+  openai_base_url: http://127.0.0.1:19000/proxy/llm
+
+# Experiment defaults
+experiment:
+  temperature: 0.9
+  n_samples: 5        # per condition per role per question
+  max_tokens: 1024
+  seed: 42
+
+# Embedding model for semantic analysis
+embedding:
+  model: all-MiniLM-L6-v2  # sentence-transformers
+
+# Visualization
+visualization:
+  figure_dpi: 150
+  style: seaborn-v0_8-whitegrid
+  font_size: 12

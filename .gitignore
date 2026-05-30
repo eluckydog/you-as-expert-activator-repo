@@ -1,0 +1,16 @@
+# Experiment results (may be large)
+results/*.json
+results/figures/*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
