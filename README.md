@@ -6,6 +6,14 @@
 
 ---
 
+## ⚠️ Scope & Constraints
+
+This experiment was conducted as a **single-person research project** (no team, no funding, **2-day timeline**). All results reported are from **one LLM** (DeepSeek via OpenAI-compatible API). Multi-model comparison (GPT-4o, Claude, Gemini, Llama, etc.) is not included.
+
+**Our contribution is the measurement framework and the replicable methodology, not universal model-agnostic claims.** We release all data and code to enable replication across other models and settings.
+
+---
+
 ## 中文摘要
 
 **卡帕西揭示了 LLM 的本质，但他给出的使用建议是不完整且非最优的。**
