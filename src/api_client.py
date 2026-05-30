@@ -77,7 +77,7 @@ class LLMClient:
         """Send a chat completion request. Returns list of response strings.
 
         Args:
-            prompt: User message.
+            prompt: User message. Must be a non-empty string.
             system: Optional system message.
             temperature: Override default temperature.
             max_tokens: Override default max_tokens.
@@ -85,7 +85,13 @@ class LLMClient:
 
         Returns:
             List of response strings (length n).
+
+        Raises:
+            ValueError: If prompt is None or empty.
         """
+        if not prompt or not isinstance(prompt, str) or not prompt.strip():
+            raise ValueError("prompt must be a non-empty string")
+
         messages = []
         if system:
             messages.append({"role": "system", "content": system})
@@ -104,6 +110,6 @@ class LLMClient:
             )
             responses = [choice.message.content for choice in response.choices]
         except Exception as e:
-            print(f"API call failed: {e}")
-            responses = [f"ERROR: {e}"] * n
+            print(f"API call failed: {type(e).__name__}")
+            responses = ["[API_ERROR]"] * n
         return responses

@@ -1,13 +1,7 @@
 ---
 name: you-as-expert-activator
-description: |
-  专家角色激活实验框架。基于 Karpathy "LLM as Simulator" 理论的实证检验。
-  核心能力：5维度测量(词汇密度/推理深度/语义偏离/一致性/角色区分度) × 
-  6种 Prompt 条件(A-F) × 8个角色 × 10个问题的对照实验管线。
-  触发词：「专家激活实验」「prompt engineering benchmark」「角色扮演质量测量」
-  「you vs expert comparison」「run phase 1-5」「analyze activation scores」
-  使用场景：Prompt 工程研究、角色扮演质量量化、LLM 行为实验、Karpathy 理论验证。
-  注意：本 Skill 是研究工具的打包，不直接执行实验。安装后通过 src/experimenter.py 驱动。
+description: "专家角色激活实验框架——基于Karpathy LLM-as-Simulator理论的实证检验。5维度测量×6种Prompt条件×8角色×10问题，对照实验管线。触发词：专家激活实验、prompt engineering benchmark、角色扮演质量测量、analyze activation scores。使用场景：Prompt工程研究、角色扮演质量量化、LLM行为实验。安装后通过src/experimenter.py驱动。"
+version: 1.0.0
 ---
 
 # You as Expert Activator
