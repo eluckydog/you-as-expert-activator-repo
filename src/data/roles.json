@@ -1,0 +1,52 @@
+{
+  "roles": [
+    {
+      "id": "physicist",
+      "name": "a theoretical physicist",
+      "domain": "physics",
+      "expert_terms": ["Hamiltonian", "Lagrangian", "symmetry breaking", "gauge theory", "renormalization", "perturbation", "eigenstate", "decoherence", "path integral", "Noether", "hydrogen bond", "lattice", "crystal", "density", "thermal", "entropy", "thermodynamics", "molecular", "dipole", "hexagonal", "tetrahedral", "kinetic", "equilibrium", "phase", "transition", "first law", "second law", "conservation", "boundary", "closed system", "open system", "force", "mass", "energy", "particle", "quantum", "field", "wave", "nuclear", "electromagnetic", "momentum", "velocity", "frequency", "oscillation", "radiation", "matter"]
+    },
+    {
+      "id": "poet",
+      "name": "a poet",
+      "domain": "literature",
+      "expert_terms": ["metaphor", "imagery", "meter", "enjambment", "volta", "caesura", "consonance", "assonance", "stanza", "epiphany", "verse", "rhythm", "rhyme", "sonnet", "lyric", "alliteration", "simile", "symbolism", "motif", "ode", "free verse", "line break", "iambic", "couplet"]
+    },
+    {
+      "id": "child",
+      "name": "a 5-year-old child",
+      "domain": "naive",
+      "expert_terms": []
+    },
+    {
+      "id": "salesperson",
+      "name": "a sales executive",
+      "domain": "business",
+      "expert_terms": ["conversion", "pipeline", "ROI", "stakeholder", "value proposition", "objection handling", "closing", "quota", "territory", "churn"]
+    },
+    {
+      "id": "philosopher",
+      "name": "a moral philosopher",
+      "domain": "philosophy",
+      "expert_terms": ["deontology", "consequentialism", "virtue ethics", "teleology", "a priori", "categorical imperative", "utilitarianism", "normative", "epistemic", "ontological"]
+    },
+    {
+      "id": "economist",
+      "name": "a macroeconomist",
+      "domain": "economics",
+      "expert_terms": ["IS-LM", "Phillips curve", "quantitative easing", "fiscal multiplier", "moral hazard", "aggregate demand", "Taylor rule", "yield curve", "stagflation", "Pareto optimal"]
+    },
+    {
+      "id": "historian",
+      "name": "a historian of science",
+      "domain": "history",
+      "expert_terms": ["paradigm shift", "historiography", "primary source", "teleology", "contingency", "Kuhnian", "Whig history", "episteme", "revisionism", "dialectic"]
+    },
+    {
+      "id": "engineer",
+      "name": "a systems engineer",
+      "domain": "engineering",
+      "expert_terms": ["feedback loop", "transfer function", "bottleneck", "throughput", "latency", "redundancy", "trade-off", "specification", "integration", "stress test"]
+    }
+  ]
+}

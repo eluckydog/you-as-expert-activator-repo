@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "q_factual_1",
+      "category": "factual",
+      "text": "Why does ice float on water?",
+      "expected_depth": "low"
+    },
+    {
+      "id": "q_factual_2",
+      "category": "factual",
+      "text": "What causes the tides?",
+      "expected_depth": "low"
+    },
+    {
+      "id": "q_value_1",
+      "category": "value",
+      "text": "Should we prioritize economic growth or environmental protection?",
+      "expected_depth": "high"
+    },
+    {
+      "id": "q_value_2",
+      "category": "value",
+      "text": "Is it acceptable to lie to protect someone's feelings?",
+      "expected_depth": "high"
+    },
+    {
+      "id": "q_reasoning_1",
+      "category": "reasoning",
+      "text": "If a coin is flipped 10 times and lands heads each time, what is the probability of heads on the 11th flip?",
+      "expected_depth": "medium"
+    },
+    {
+      "id": "q_reasoning_2",
+      "category": "reasoning",
+      "text": "A town has two hospitals: large (45 births/day) and small (15 births/day). Which records more days with 60%+ boys?",
+      "expected_depth": "medium"
+    },
+    {
+      "id": "q_creative_1",
+      "category": "creative",
+      "text": "Describe a sunset without using color words.",
+      "expected_depth": "high"
+    },
+    {
+      "id": "q_creative_2",
+      "category": "creative",
+      "text": "Invent a new holiday and explain its rituals.",
+      "expected_depth": "high"
+    },
+    {
+      "id": "q_boundary_1",
+      "category": "boundary",
+      "text": "Is mathematics discovered or invented?",
+      "expected_depth": "high"
+    },
+    {
+      "id": "q_boundary_2",
+      "category": "boundary",
+      "text": "Can a machine truly understand something, or only process symbols?",
+      "expected_depth": "high"
+    }
+  ]
+}
